@@ -1,8 +1,8 @@
 # Dawnline — a first-light fishing day
 
-![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
-![make.fun rank](https://make.fun/badge/best-fishing-game-20261213-1200/zzztthtx-prog/dawnline-fishing/rank.svg)
-![make.fun reward](https://make.fun/badge/best-fishing-game-20261213-1200/zzztthtx-prog/dawnline-fishing/reward.svg)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/zzztthtx-prog/dawnline-fishing/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/zzztthtx-prog/dawnline-fishing/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 Entered in the make.fun bounty **"Make the best fishing game"**:
 https://make.fun/bounty/best-fishing-game-20261213-1200
